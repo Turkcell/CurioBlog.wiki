@@ -10,11 +10,11 @@ REQUEST SAMPLE:
 
 
 FORM PARAMETER DEFINITIONS:
-* sessionCode  (the code taken from session create operation)
-* trackingCode (trackingCode of application defined @Curio)
-* visitorCode  (visitorCode of the user given by Curio-SDK)
-* pushToken    (push token taken from GCM & APNS) 
-* pushId       (optional parameter for defining which push is opened)
+* sessionCode  :the code taken from session create operation
+* trackingCode :trackingCode of application defined @Curio
+* visitorCode  :visitorCode of the user given by Curio-SDK
+* pushToken    :push token taken from GCM & APNS
+* pushId       :optional parameter for defining which push is opened
 
 
 ENVIRONMENTS:
