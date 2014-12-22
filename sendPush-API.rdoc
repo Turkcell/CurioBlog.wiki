@@ -33,6 +33,9 @@ This API is used for sending push messages to devices.
 * *platforms* : Platform definitions for sending push ( with id & custom parameters for push)
 * *rules* : Must be set as "SELECTIVE" for sending push with tokens. 
 
+=== RESPONSE:
+* Long : the pushId which can be used for tracking the push status is returned.
+
 === ENVIRONMENTS:
 * Test : http://curiotest.turkcell.com.tr
 * Prod : http://curio.turkcell.com.tr
