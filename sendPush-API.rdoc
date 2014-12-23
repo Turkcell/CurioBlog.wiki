@@ -39,3 +39,17 @@ This API is used for sending push messages to devices.
 === ENVIRONMENTS:
 * Test : http://curiotest.turkcell.com.tr
 * Prod : http://curio.turkcell.com.tr
+
+== OTHER RULE TYPES
+* SELECTIVE
+* BULK 
+* ONLINE
+* SCREEN
+* EVENT
+* DEVICE_TYPE
+* OPERATING_SYSTEM
+* VERSION
+* DEVICE_VENDOR
+* GSM_OPERATOR
+* DEVICE_MODEL
+* SCREEN_RESOLUTION
