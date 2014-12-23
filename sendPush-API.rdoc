@@ -7,13 +7,13 @@ This API is used for sending push messages to devices.
 { 
   "messageContent" : "Content of push message!",
   "platforms" : [ { 
-        "profilePlatform" : {"trackingCode": "ADSAOXD", "profilePlatformType":"ANDROID"} ,
+        "profilePlatform" : {"id": 421} ,
         "messageParams" : [  
             {"messageKey":"ios-key-1", "messageValue":"value-1"},
             {"messageKey":"ios-key-2", "messageValue":"value-2"}
          ]
       }, { 
-        "profilePlatform" : {"trackingCode": "ADSAOXD", "profilePlatformType":"IOS"} ,
+        "profilePlatform" : {"id": 420} ,
         "messageParams" : [  
             {"messageKey":"android-key-2", "messageValue":"value-2"},
             {"messageKey":"android-key-1", "messageValue":"value-1"}
