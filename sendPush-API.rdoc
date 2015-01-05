@@ -21,6 +21,7 @@ This API is used for sending push messages to devices.
       } ],
   "rules" : [ { 
         "pushType" : "SELECTIVE", "tokens":["token-1", "token-2", "token-3"]}]
+        "pushType" : "CUSTOM_ID", "tokens":["customId-1", "customId-2", "customId-3"]}]
       } ] 
 }
 
@@ -31,7 +32,7 @@ This API is used for sending push messages to devices.
 === JSON FIELD DEFINITIONS:
 * *messageContent* : Content of push message to send. 
 * *platforms* : Platform definitions for sending push ( with id & custom parameters for push)
-* *rules* : Must be set as "SELECTIVE" for sending push with tokens. 
+* *rules* : Must be set as "SELECTIVE" for sending push with tokens. Must be set as "CUSTOM_ID" for sending push with customId's. 
 
 === RESPONSE:
 * Long : the pushId which can be used for tracking the push status is returned.
