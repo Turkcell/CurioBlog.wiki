@@ -1,9 +1,9 @@
 This API is used for sending push messages to devices.
 
-=== REQUEST SAMPLE: (For sending push to defined tokens)
+=== REQUEST SAMPLE: 
 * POST /CurioAdmin/sapi/push/send/{profileId}/{authToken}
 * Content-Type: application/json
-* Request Body: 
+* Request Body:  (For sending push to defined tokens)
 { 
   "messageContent" : "Content of push message!",
   "platforms" : [ { 
@@ -21,9 +21,29 @@ This API is used for sending push messages to devices.
       } ],
   "rules" : [ { 
         "pushType" : "SELECTIVE", "tokens":["token-1", "token-2", "token-3"]}]
+      } ] 
+}
+* Request Body:  (For sending push to defined customId's)
+{ 
+  "messageContent" : "Content of push message!",
+  "platforms" : [ { 
+        "profilePlatform" : {"id": 421} ,
+        "messageParams" : [  
+            {"messageKey":"ios-key-1", "messageValue":"value-1"},
+            {"messageKey":"ios-key-2", "messageValue":"value-2"}
+         ]
+      }, { 
+        "profilePlatform" : {"id": 420} ,
+        "messageParams" : [  
+            {"messageKey":"android-key-2", "messageValue":"value-2"},
+            {"messageKey":"android-key-1", "messageValue":"value-1"}
+         ]
+      } ],
+  "rules" : [ { 
         "pushType" : "CUSTOM_ID", "tokens":["customId-1", "customId-2", "customId-3"]}]
       } ] 
 }
+
 
 === REQUEST PARAMETER DEFINITIONS:
 * *profileId* : ID of profile definition @Curio
