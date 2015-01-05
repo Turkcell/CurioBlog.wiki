@@ -3,7 +3,7 @@ This API is used for sending : push token of device to Curio & push open informa
 === REQUEST SAMPLE:
 * POST /api/visitor/setPushData 
 * Content-Type: application/x-www-form-urlencoded
-* FormParameters: *sessionCode*=GFGF-GFDG-RRER-FDFS&*trackingCode*=5L54XP88&*visitorCode*=DSDS-ERER-EREF-DGD&*pushToken*=6a46c93468fc7510f85173f307aaa81e720789c2db6593c6e9448b5191cec263&*pushId*=32621
+* FormParameters: *sessionCode*=GFGF-GFDG-RRER-FDFS&*trackingCode*=5L54XP88&*visitorCode*=DSDS-ERER-EREF-DGD&*pushToken*=6a46c93468fc7510f85173f307aaa81e720789c2db6593c6e9448b5191cec263&*pushId*=32621&*customId*=555555
 
 === FORM PARAMETER DEFINITIONS:
 * *sessionCode* :the code taken from session create operation
@@ -11,6 +11,7 @@ This API is used for sending : push token of device to Curio & push open informa
 * *visitorCode* :visitorCode of the user given by Curio-SDK
 * *pushToken* :push token taken from GCM & APNS
 * *pushId* :optional parameter for defining which push is opened
+* *customId* :optional parameter for setting a "CustomId" for the client
 
 === ENVIRONMENTS:
 * Test : http://curiotest.turkcell.com.tr
