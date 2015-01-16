@@ -9,6 +9,19 @@ This API is used for sending push messages to devices.
 * *authToken* : a token which is generated using HmacMD5 encryption on "pushId + currentTime(yyyyMMddHHmm) + apiKey of the application @Curio"
 
 === RESPONSE:
+{
+    "pushState": "FINISHED",
+    "messages": [
+        {
+            "customId": null,
+            "token": "6a46c93468fc7510f85173f307aaa81e720789c2db6593c6e9448b5191cec263",
+            "status": "SUCCESS",
+            "sendDate": 1419580676189,
+            "error": null,
+            "result": "[1] transmitted {\"pId\":\"34737\",\"aps\":{\"sound\":\"default\",\"alert\":\"test\"}} on first attempt to token 6a46c..ec263"
+        }
+    ]
+}
 * *state* : The state of the push message which is being queried. 
 * *messages* : List of sent messages with customId and token information.
 
