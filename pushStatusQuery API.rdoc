@@ -22,7 +22,7 @@ This API is used for sending push messages to devices.
         }
     ]
 }
-* *state* : The state of the push message which is being queried. 
+* *pushState* : The state of the push message which is being queried. 
 * *messages* : List of sent messages with customId and token information.
 
 === ENVIRONMENTS:
