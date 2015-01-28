@@ -1,10 +1,10 @@
 This API is used for getting Visitor information by Visitor Code.
 
 # REQUEST SAMPLE:
-* **GET** /sapi/visitor/byVisitorCode/**TRACKING_CODE**/**VISITOR_CODE**/**AUTH_TOKEN**
-* **Host:** curiotest.turkcell.com.tr
-* **Cache-Control:** no-cache
-* **Content-Type:** application/x-www-form-urlencoded
+**GET** /sapi/visitor/byVisitorCode/**TRACKING_CODE**/**VISITOR_CODE**/**AUTH_TOKEN**
+**Host:** curiotest.turkcell.com.tr
+**Cache-Control:** no-cache
+**Content-Type:** application/x-www-form-urlencoded
 
 # RESPONSE SAMPLE:
 
