@@ -1,7 +1,7 @@
 This API is used for getting Visitor information by Visitor Code.
 
 # REQUEST SAMPLE:
-* **GET** /CurioAdmin/sapi/visitor/byVisitorCode/**TRACKING_CODE**/**VISITOR_CODE**/**AUTH_TOKEN** HTTP/1.1
+* **GET** /sapi/visitor/byVisitorCode/**TRACKING_CODE**/**VISITOR_CODE**/**AUTH_TOKEN** HTTP/1.1
 * **Host:** curiotest.turkcell.com.tr
 * **Cache-Control:** no-cache
 * **Content-Type:** application/x-www-form-urlencoded
