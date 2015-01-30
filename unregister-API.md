@@ -11,7 +11,7 @@ This API is used for un-registering push token of device from Curio
 * *visitorCode* : visitorCode of the user given by Curio-SDK
 * *pushToken* : optional push token taken from GCM & APNS
 * *customId* : optional parameter for setting a "CustomId" for the client
-**Note:** At least pushToken or customId must be given in order to register token successfully.
+* **Note:** At least pushToken or customId must be given in order to register token successfully.
 
 ##ENVIRONMENTS:
 * Test : http://curiotest.turkcell.com.tr
