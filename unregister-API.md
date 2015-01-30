@@ -1,7 +1,7 @@
 This API is used for un-registering push token of device from Curio
 
 ##REQUEST SAMPLE:
-* POST /api/visitor/unregister
+* POST /api/v2/visitor/unregister (/api/visitor/unregister)
 * Content-Type: application/x-www-form-urlencoded
 * FormParameters: *sessionCode*=GFGF-GFDG-RRER-FDFS&*trackingCode*=5L54XP88&*visitorCode*=DSDS-ERER-EREF-DGD&*pushToken*=6a46c93468fc7510f85173f307aaa81e720789c2db6593c6e9448b5191cec263&*customId*=555555
 
