@@ -1,7 +1,7 @@
 This API is used for getting Visitor information by Push Token.
 
 # REQUEST SAMPLE:
-* **GET** /sapi/visitor/byPushToken/**TRACKING_CODE**/**PLATFORM_TYPE**/**PUSH_TOKEN**/**AUTH_TOKEN** HTTP/1.1
+* **GET** /sapi/visitor/byPushToken/**PROFILE_ID**/**PLATFORM_TYPE**/**PUSH_TOKEN**/**AUTH_TOKEN** HTTP/1.1
 * **Host:** curiotest.turkcell.com.tr
 * **Cache-Control:** no-cache
 * **Content-Type:** application/x-www-form-urlencoded
@@ -21,7 +21,7 @@ This API is used for getting Visitor information by Push Token.
 `}`
 
 # PATH VARIABLE DEFINITIONS:
-* **trackingCode** :trackingCode of application defined @Curio
+* **profileId** :profileIdof application defined @Curio
 * **platformType** :visitors platform type (IOS, ANDROID, WEB, ...)
 * **pushToken** :visitors push token
 * **authToken** :authorization token
