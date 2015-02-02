@@ -1,7 +1,7 @@
 This API is used for getting Visitor information by Custom ID.
 
 # REQUEST SAMPLE:
-* **GET** /sapi/visitor/byCustomId/**TRACKING_CODE**/**PLATFORM_TYPE**/**CUSTOM_ID**/**AUTH_TOKEN** HTTP/1.1
+* **POST** /sapi/visitor/byCustomId/**PROFILE_ID**/**PLATFORM_TYPE**/**CUSTOM_ID**/**AUTH_TOKEN**?customId=**CUSTOM_ID** HTTP/1.1
 * **Host:** curiotest.turkcell.com.tr
 * **Cache-Control:** no-cache
 * **Content-Type:** application/x-www-form-urlencoded
@@ -21,7 +21,7 @@ This API is used for getting Visitor information by Custom ID.
 `}`
 
 # PATH VARIABLE DEFINITIONS:
-* **trackingCode** :trackingCode of application defined @Curio
+* **profileID** :profile id of application defined @Curio
 * **platformType** :visitors platform type (IOS, ANDROID, WEB, ...)
 * **customID** :visitors custom id
 * **authToken** :authorization token
