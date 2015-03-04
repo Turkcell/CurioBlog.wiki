@@ -1,12 +1,13 @@
 This API is used for sending push messages to devices.
 
 === REQUEST SAMPLE: 
-* GET /sapi/push/status/{pushId}/{authToken}
+* GET /sapi/push/status/{pushId}/{timestamp}/{hash}
 * Content-Type: application/json
 
 === REQUEST PARAMETER DEFINITIONS:
 * *pushId* : ID of sent push @Curio
-* *authToken* : a token which is generated using HmacMD5 encryption on "pushId + currentTime(yyyyMMddHHmm) + apiKey of the application @Curio"
+* *timestamp* : Current timestamp as long
+* *hash* : a token which is generated using HmacMD5 encryption on (pushId + timestamp + apiKey of the application @Curio)
 
 === RESPONSE:
 {
