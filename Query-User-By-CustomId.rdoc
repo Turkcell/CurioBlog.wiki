@@ -8,7 +8,7 @@ This API is used for getting Visitor information(s) by Custom ID.
 
 === RESPONSE SAMPLE:
 {
-    "trackingCode": "508RW8WA",
+    ["trackingCode": "508RW8WA",
     "visitorCode": "f0cdc133-791a-4dde-8445-3478249b4939",
     "lastTime": 1422430549118,
     "ip": "127.0.0.1",
@@ -16,7 +16,7 @@ This API is used for getting Visitor information(s) by Custom ID.
     "screen": "1920x1080",
     "visitCount": 396,
     "pushToken": "f0cdc133-791a-4dde-8445-3478249b4939",
-    "customId": "5304556753"
+    "customId": "5304556753"]
 }
 
 === REQUEST PARAMETER DEFINITIONS:
