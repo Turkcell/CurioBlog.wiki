@@ -7,7 +7,7 @@ This API is used for sending push messages to devices.
 === REQUEST PARAMETER DEFINITIONS:
 * *pushId* : ID of sent push @Curio
 * *timestamp* : Current timestamp as long
-* *hash* : a token which is generated using HmacMD5 encryption on (pushId + timestamp + apiKey of the application @Curio)
+* *hash* : a token which is generated using HmacMD5 encryption on "pushId + timestamp + apiKey of the application @Curio"
 
 === RESPONSE:
 {
