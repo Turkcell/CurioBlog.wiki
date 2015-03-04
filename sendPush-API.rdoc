@@ -1,7 +1,7 @@
 This API is used for sending push messages to devices.
 
 === REQUEST SAMPLE: 
-* POST /CurioAdmin/sapi/push/send/{profileId}/{authToken}
+* POST /CurioAdmin/sapi/push/send/{profileId}/{timestamp}/{hash}
 * Content-Type: application/json
 * Request Body:  (For sending push to defined tokens)
 { 
@@ -47,7 +47,8 @@ This API is used for sending push messages to devices.
 
 === REQUEST PARAMETER DEFINITIONS:
 * *profileId* : ID of profile definition @Curio
-* *authToken* : a token which is generated using HmacMD5 encryption on "profileId + currentTime(yyyyMMddHHmm) + apiKey of the application @Curio"
+* *timestamp* : Current timestamp as long
+* *hash* : a token which is generated using HmacMD5 encryption on "profileId + timestamp + apiKey of the application @Curio
 
 === JSON FIELD DEFINITIONS:
 * *messageContent* : Content of push message to send. 
