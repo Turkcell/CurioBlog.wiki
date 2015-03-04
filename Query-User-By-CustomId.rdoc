@@ -1,0 +1,30 @@
+This API is used for getting Visitor information(s) by Custom ID.
+
+=== REQUEST SAMPLE: 
+* POST /sapi/visitor/byCustomId/{profileId}/{timestamp}/{hash}
+* Content-Type: application/x-www-form-urlencoded
+* Request Body: 
+{customId}
+
+=== RESPONSE SAMPLE:
+{
+    "trackingCode": "508RW8WA",
+    "visitorCode": "f0cdc133-791a-4dde-8445-3478249b4939",
+    "lastTime": 1422430549118,
+    "ip": "127.0.0.1",
+    "os": "Windows 7",
+    "screen": "1920x1080",
+    "visitCount": 396,
+    "pushToken": "f0cdc133-791a-4dde-8445-3478249b4939",
+    "customId": "5304556753"
+}
+
+=== REQUEST PARAMETER DEFINITIONS:
+* *profileId* : ID of profile definition @Curio
+* *timestamp* : Current timestamp as long
+* *hash* : a token which is generated using HmacMD5 encryption on "profileId + timestamp + apiKey of the application @Curio
+* *customId* : customId to be queried is given as request body
+
+=== ENVIRONMENTS:
+* Test : http://curiotest.turkcell.com.tr
+* Prod : http://curio.turkcell.com.tr
