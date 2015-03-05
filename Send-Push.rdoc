@@ -47,7 +47,7 @@ This API is used for sending push messages to devices.
 
 === REQUEST PARAMETER DEFINITIONS:
 * *profileId* : ID of profile definition @Curio
-* *timestamp* : Current timestamp as long
+* *timestamp* : Current timestamp as long (in milliseconds)
 * *hash* : a token which is generated using HmacMD5 encryption on "profileId + timestamp + apiKey of the application @Curio
 
 === JSON FIELD DEFINITIONS:
