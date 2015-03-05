@@ -20,7 +20,7 @@ This API is used for getting Visitor information by Push Token.
 === REQUEST PARAMETER DEFINITIONS:
 * *profileId* : ID of profile definition @Curio
 * *pushToken* : Push token to be queried
-* *timestamp* : Current timestamp as long
+* *timestamp* : Current timestamp as long (in milliseconds)
 * *hash* : a token which is generated using HmacMD5 encryption on "profileId + timestamp + apiKey of the application @Curio"
 
 === ENVIRONMENTS:
