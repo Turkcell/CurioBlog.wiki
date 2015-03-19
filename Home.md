@@ -8,6 +8,9 @@
 [Query Push Status](https://github.com/Turkcell/CurioBlog/wiki/Query-Push-Status) <br/>
 
 
+[**Example Authentication Code for Server API's](https://github.com/Turkcell/CurioBlog/wiki/Server-API-Authentication-Code)<br/>
+
+
 ***
 # SDK API's: <br/>
 [Set Push Data](https://github.com/Turkcell/CurioBlog/wiki/Set-Push-Data) <br/>
