@@ -1,3 +1,5 @@
+Oluşturulan hash'i kontrol etmek için : http://www.freeformatter.com/hmac-generator.html
+
 
 
 	import javax.crypto.Mac;
