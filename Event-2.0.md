@@ -12,7 +12,8 @@ This API is used for creating and ending event.
 * *sessionCode* :the code taken from session create operation
 * *visitorCode* :visitorCode of the user given by Curio-SDK
 * *hitCode* :hit code received from hit create response
-* *eventKey* :event key value. You can create event categories and sub-categories using angle bracket (greater than symbol). e.g. Category1>Category2>...>CategoryN
+* *eventKey* :event key value. You can create event categories and sub-categories by using angle bracket (greater than symbol). 
+e.g. Category1>Category2>...>CategoryN
 * *eventValue* :event value
 * *eventLabel* :optional parameter event label value
 * *sessionTimeout* :optional parameter for session timeout
