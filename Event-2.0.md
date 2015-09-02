@@ -30,7 +30,7 @@ e.g. Category1>Category2>...>CategoryN
 * *sessionCode* :the code taken from session create operation
 * *visitorCode* :visitorCode of the user given by Curio-SDK
 * *eventCode* :event code received from event create response
-
+* *eventDuration* (optional): predefined event duration for offline events
 
 ### ENVIRONMENTS:
 * Test : http://curiotest.turkcell.com.tr
